@@ -12,6 +12,13 @@ node budget (deterministic: no clock, no randomness). Evaluation: material
 trading while ahead. Plays the make.fun house ladder through the env at
 `MAKEFUN_ENV_URL`.
 
+## Packing
+
+`main.py` is the entrypoint produced by the kit's `makefun compress`
+(LZMA, makefun-compress/v1) from the readable golfed source (5,337 bytes)
+— 2,517 bytes as committed, inside the 4,096-byte cap. The readable source
+travels beside the transcripts so the build can be checked line by line.
+
 ## Run it
 
 ```sh
@@ -34,6 +41,8 @@ python3 main.py
   byte (deterministic), total thinking 145 s of the 360 s trial cap.
   An earlier run with a larger node budget scored Elo 1190 but hit the
   360 s cap and lost games on time, so the budget was cut for reliability.
+- Size as committed: `main.py` 2,517 bytes (cap 4,096), whole repo 6,564
+  bytes (cap 8,192).
 - Local grade: `node cli/makefun.mjs grade-local --kit <kit> --bot . --driver process`
 
 ---
